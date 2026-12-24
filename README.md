@@ -26,6 +26,6 @@ Lieu suivant / précédent	Flèches ← →	Boutons en bas
 Boutons en bas de l'écran : Animation, Étiquettes, Visite auto, Mode jour, Voiture volante.
  📁 Structure
  la-rochelle-2099/
-├── index.html    # la scène 3D complète (HTML, CSS, JavaScript)
+├── README.md   
 ├── apercu.png    # image d'aperçu (README et réseaux sociaux)
-└── README.md
+└── index.html   # la scène 3D complète (HTML, CSS, JavaScript)
