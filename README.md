@@ -1,6 +1,7 @@
 # La-rochelle-2099
 La Rochelle réimaginée en métropole futuriste, dans un style anime néon. Une scène 3D explorable directement dans le navigateur, construite autour du Vieux-Port et de ses tours historiques.
 ![Aperçu de La Rochelle 2099](apercu la rochelle.png)
+
 🔗 Démo en ligne : /la-rochelle-2099/
 
 ⚠️ Version stylisée : les formes et les distances sont simplifiées, la ville n'est pas à l'échelle.
